@@ -1,0 +1,9 @@
+Package: com.tetooyo.ipados15kit
+Name: iPadOS15Kit
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Complete iPadOS 15 style overhaul for iOS 9 iPad (Floating Dock, Home Bar, Rounded Folders & App Switcher Cards, Top-Right CC, Press Home Lock Screen, Rounded Banners/HUD/Alerts).
+Maintainer: tetooyo
+Author: tetooyo
+Section: Tweaks
+Depends: mobilesubstrate
