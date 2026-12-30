@@ -16,7 +16,8 @@ jobs:
       - name: Install build dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y build-essential fakeroot git perl zip unzip curl xz-utils libtinfo5 dpkg-dev
+          sudo apt-get install -y build-essential fakeroot git perl zip unzip curl xz-utils libtinfo6 dpkg-dev
+          sudo ln -sf /usr/lib/x86_64-linux-gnu/libtinfo.so.6 /usr/lib/x86_64-linux-gnu/libtinfo.so.5
 
       - name: Install Theos
         run: |
