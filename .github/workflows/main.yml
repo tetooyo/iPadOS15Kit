@@ -18,9 +18,10 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y build-essential fakeroot git perl zip unzip curl xz-utils dpkg-dev
           sudo rm -f /usr/lib/x86_64-linux-gnu/libtinfo.so.5
-          curl -sSL -o /tmp/libtinfo5.deb http://security.ubuntu.com/ubuntu/pool/universe/n/ncurses/libtinfo5_6.3-2ubuntu0.2_amd64.deb
-          sudo apt-get install -y /tmp/libtinfo5.deb
-          rm -f /tmp/libtinfo5.deb
+          echo "deb http://archive.ubuntu.com/ubuntu/ jammy universe" | sudo tee /etc/apt/sources.list.d/jammy.list
+          sudo apt-get update
+          sudo apt-get install -y libtinfo5
+          sudo rm -f /etc/apt/sources.list.d/jammy.list
 
       - name: Install Theos
         run: |
